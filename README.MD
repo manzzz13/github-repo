@@ -1,2 +1,5 @@
- my first readme file omg
- this is a test update
+git hub practice
+aout this repo
+
+## Contact
+Reach me at manya@example.com
